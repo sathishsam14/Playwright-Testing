@@ -53,3 +53,4 @@ test("minimumPrice", async ({ page }) => {
   console.log(minValue);
   console.log(productName);
 });
+This is a clone branch
